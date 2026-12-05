@@ -1,0 +1,26 @@
+# Speaker Identification – Bengali Audio
+
+## Project Overview
+This sample project demonstrates how to identify different speakers in a Bengali audio conversation.
+
+## Sample Transcript
+
+**Speaker 1:** তুমি কেমন আছো?
+
+**Speaker 2:** আমি ভালো আছি। তুমি কেমন আছো?
+
+**Speaker 1:** আমিও ভালো আছি।
+
+## Speaker Labels
+- Speaker 1: First person speaking in the conversation.
+- Speaker 2: Second person speaking in the conversation.
+
+## Annotation Guidelines
+1. Identify each speaker consistently.
+2. Use Speaker 1, Speaker 2, and so on.
+3. Start a new label whenever the speaker changes.
+4. Do not guess unclear speech.
+5. Maintain accurate Bengali spelling.
+
+## Project Type
+Sample Practice Project – Bengali Audio Annotation
